@@ -1,0 +1,20 @@
+# Environment variables management
+python-dotenv
+
+# HTTP client for API calls
+aiohttp
+
+# Core LiveKit Agents framework with voice support
+livekit-agents[openai,silero,turn-detector]
+
+# Voice processing plugins
+livekit-plugins-groq
+livekit-plugins-elevenlabs
+livekit-plugins-silero
+
+# Audio processing
+sounddevice
+numpy
+
+# Optional fallback plugins
+livekit-plugins-openai
